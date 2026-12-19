@@ -14,7 +14,8 @@ A simple and responsive web app that helps keep track of everyday income and exp
 
 ### Mobile View
 
-![Mobile View](screenshots/mobile.jpeg)
+<img src="screenshots/mobile.jpeg" alt="Mobile View" width="280">
+
 # About the Project
 
 Keeping track of small expenses can get confusing over time. This project provides a simple way to record transactions, see where money is going, and keep an eye on the remaining balance.
