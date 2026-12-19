@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Expense Tracker</h1>
+        <p>Manage your money, track your spending</p>
+        <button id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">
+            ☾
+        </button>
+    </header>
+    <main>
+        <section>
+            <h2>Financial Overview</h2>
+            <div class="summary-container">
+                <div class="summary-card" id="income-card">
+                    <h3>Total Income</h3>
+                    <p id="total-income">Rs0</p>
+                </div>
+                <div class="summary-card" id="expense-card">
+                    <h3>Total Expense</h3>
+                    <p id="total-expenses">Rs0</p>
+                </div>
+                <div class="summary-card" id="balance-card">
+                    <h3>Balance</h3>
+                    <p id="balance">Rs0</p>
+                </div>
+            </div>
+
+        </section>
+        <section>
+            <H2>Add Transaction</H2>
+            <form id="transaction-form">
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <input type="text" id="description" name="description" placeholder="e.g. Grocery" required>
+                </div>
+                <div class="form-group">
+                    <label for="amount">Amount</label>
+
+                    <input type="number" id="amount" placeholder="Enter amount" name="amount" min="0.01" step="0.01"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="type">Transaction Type</label>
+                    <select id="type" name="type" required>
+                        <option value="" selected disabled>Select type</option>
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select name="category" id="category">
+                        <option value="" selected disabled>Select Category </option>
+                        <option value="food">Food</option>
+                        <option value="travel">Travel</option>
+                        <option value="education">Education</option>
+                        <option value="shopping">Shopping</option>
+                        <option value="bill">Bill</option>
+                        <option value="entertainment">Entertainment</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+        <section id="transactions-detail">
+            <h2>Transactions Detail</h2>
+
+            <p id="empty-state">No transactions yet. Add your first transaction!</p>
+
+            <ul id="transaction-list">
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>Expense Tracker | Built with HTML, CSS & JavaScript</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
