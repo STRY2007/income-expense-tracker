@@ -24,7 +24,7 @@ The application is built using HTML, CSS and JavaScript, with LocalStorage to sa
 
 # What can you do with it?
 
--Add transactions  Record income and expenses with their description, amount, category and date.
+- Add transactions  Record income and expenses with their description, amount, category and date.
 - Edit transactions: Made a mistake? Update an existing transaction instead of entering everything again.
 - Delete transactions: Remove a transaction when needed.
 - View your summary: See total income, total expenses and your current balance.
@@ -41,6 +41,7 @@ The application is built using HTML, CSS and JavaScript, with LocalStorage to sa
 - LocalStorage – for saving transactions and theme preferences.
 - Git & GitHub – for version control and source code hosting.
 - GitHub Pages – for deployment.
+- ChatGPT –  for debugging, fixing logics and styling the webpage.
 
 # Running the Project Locally
 
